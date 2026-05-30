@@ -1,0 +1,10 @@
+[package]
+name = "fen-to-image"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arboard = { version = "3.6.1", features = ["wayland-data-control", "wl-clipboard-rs"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+wl-clipboard-rs = "0.9"
+urlencoding = "2.1"

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=FenToImage
+Comment=Copy chess position image to clipboard
+Exec=fen-to-image %u
+Type=Application
+Terminal=false
+MimeType=x-scheme-handler/fen;
+Categories=Utility;Game;BoardGame;
